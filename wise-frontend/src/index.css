@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wise-dark: #1a3c24;
+  --color-wise-light: #e6f0e6;
+}
+
+@layer base {
+  body {
+    @apply bg-wise-light text-gray-800;
+  }
+}
